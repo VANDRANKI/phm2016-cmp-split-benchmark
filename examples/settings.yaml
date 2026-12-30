@@ -1,0 +1,47 @@
+# Runs with a removal rate above this limit are left out of the training set in the
+# "extreme_runs_removed" run set. The "all_runs" run set keeps them.
+removal_rate_limit: 4000
+
+splits:
+  test_share: 0.2
+  random_seeds: [0, 1]
+  matched_seeds: [100, 101]
+  fold_seeds: [1000, 1001]
+  folds: 5
+
+features:
+  neighbors: 3
+
+models:
+  random_state: 0
+  tuning_folds: 5
+  ridge:
+    alpha: [0.1, 1, 10, 100]
+  random_forest:
+    n_estimators: 20
+    max_features: 0.33
+    min_samples_leaf: [1, 5]
+  gradient_boosting:
+    n_estimators: 20
+    max_depth: 3
+    learning_rate: [0.05, 0.1]
+  nearest_neighbors:
+    n_neighbors: [5, 10, 20]
+
+bootstrap:
+  block_length: 5
+  resamples: 100
+  seed: 2016
+
+clock_test:
+  seeds: [0, 1]
+
+measurement_delay:
+  delays: [0, 2]
+  block_length: 5
+
+separate_implementation:
+  seeds: [0, 1]
+  fold_seeds: [0, 1]
+  gradient_boosting: {n_estimators: 20, learning_rate: 0.05, max_depth: 3, subsample: 0.8}
+  random_forest: {n_estimators: 20, min_samples_leaf: 2, max_features: 0.33}

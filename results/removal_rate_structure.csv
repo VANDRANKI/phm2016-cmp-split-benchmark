@@ -1,0 +1,5 @@
+quantity,group,value
+share of variance between chamber groups,all,0.9389
+correlation of consecutive runs,A-123,0.6711
+correlation of consecutive runs,A-456,0.8635
+correlation of consecutive runs,B-456,0.8938

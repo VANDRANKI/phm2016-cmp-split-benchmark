@@ -1,0 +1,11 @@
+model,design,mse,mse_min,mse_max
+gradient_boosting,random,11.5738,10.0344,13.3486
+gradient_boosting,"later runs, random folds",12.3980,12.1196,12.6419
+gradient_boosting,chronological,21.7488,,
+gradient_boosting,official_test,11.6130,,
+gradient_boosting,official_validation,11.3834,,
+random_forest,random,13.7584,10.8635,17.4633
+random_forest,"later runs, random folds",15.7473,15.2716,16.5836
+random_forest,chronological,33.8341,,
+random_forest,official_test,16.9906,,
+random_forest,official_validation,21.2903,,

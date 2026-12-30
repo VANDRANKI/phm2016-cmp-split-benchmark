@@ -1,0 +1,10 @@
+set,group,runs,inside_training_period,shared_with_training
+training,A-123,368,368,
+training,A-456,798,798,
+training,B-456,815,815,
+test,A-123,73,73,0
+test,A-456,165,165,0
+test,B-456,186,186,0
+validation,A-123,67,67,0
+validation,A-456,185,185,0
+validation,B-456,172,171,0

@@ -1,0 +1,14 @@
+model,features,n_test,random_mse,random_min,random_max,later_mse,later_to_random
+stage_mean,none,396,789.2646,787.3594,790.9624,797.7275,1.0107
+group_mean,none,396,37.0694,37.0053,37.2015,46.0260,1.2416
+persistence,none,396,17.7536,16.6039,18.4204,24.2834,1.3678
+preston_linear,main,396,31.8368,31.5908,31.9794,47.7393,1.4995
+ridge,main,396,27.9154,27.8046,28.0981,44.8321,1.6060
+random_forest,main,396,15.8968,15.5056,16.3052,28.4076,1.7870
+gradient_boosting,main,396,12.7906,12.5579,13.0371,21.1982,1.6573
+nearest_neighbors,main,396,42.8148,40.0178,44.5054,52.4894,1.2260
+preston_linear,main+neighbors,396,13.7178,13.1476,14.0684,25.8792,1.8865
+ridge,main+neighbors,396,12.8728,12.3399,13.1455,27.8663,2.1647
+random_forest,main+neighbors,396,11.5389,11.3422,11.7011,23.8784,2.0694
+gradient_boosting,main+neighbors,396,11.3717,10.8654,11.8697,27.3892,2.4085
+nearest_neighbors,main+neighbors,396,25.3437,24.1510,26.5423,35.3474,1.3947
